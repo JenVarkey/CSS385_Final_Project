@@ -20,7 +20,6 @@ MonoBehaviour:
     rid: 6049946430807212111
   m_ActivePlatformGuid: 
   m_AdditionalPlatformBuildSettings: []
-<<<<<<< HEAD
   m_OverrideGlobalSceneList: 1
   m_Scenes:
   - m_enabled: 1
@@ -62,10 +61,6 @@ MonoBehaviour:
   - m_enabled: 0
     m_path: Assets/Scenes/LevelTemplate.unity
     m_guid: 55c256ce993272f45badaad0845a2f4c
-=======
-  m_OverrideGlobalSceneList: 0
-  m_Scenes: []
->>>>>>> 3a2e17a0ee1701ddc4d8a8d15423d47c0f59ad99
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
